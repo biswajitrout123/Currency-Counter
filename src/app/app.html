@@ -1,0 +1,22 @@
+<!-- <h1>Custom Pipe in Angular</h1>
+
+<h2>{{amount | currencyConverter}}</h2>
+
+<h2>{{100 | currencyConverter:12}}</h2>
+<h2>{{amount| currencyConverter:5}}</h2>
+ -->
+
+
+
+<!--  -->
+
+
+<div class="container">
+  <h1>Currency Converter (Custom Pipe)</h1>
+
+  <p>{{ amount | currencyConverter:'USD':'INR' }}</p>
+  <p>{{ amount | currencyConverter:'USD':'EUR' }}</p>
+  <p>{{ amount | currencyConverter:'EUR':'GBP' }}</p>
+  <p>{{ 100 | currencyConverter:'INR':'USD' }}</p>
+</div>
+
